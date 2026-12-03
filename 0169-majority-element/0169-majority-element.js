@@ -12,9 +12,10 @@ var majorityElement = function (nums) {
         map.set(nums[i], (map.get(nums[i]) || 0) + 1);
         map.set(nums[len - i - 1], (map.get(nums[len - i - 1]) || 0) + 1);
 
-        if (map.get(nums[i]) > map.get(res) || map.get(nums[len - i - 1]) > map.get(res) ) {
-            res = nums[i]
-        }
+        if (map.get(nums[i]) > map.get(res)) res = nums[i]
+
+        if (map.get(nums[len - i - 1]) > map.get(res)) res = nums[len - i - 1]
+
         if (map.get(res) > len / 2) {
             return res;
         }
