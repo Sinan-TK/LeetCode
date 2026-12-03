@@ -6,6 +6,7 @@ var majorityElement = function (nums) {
     let map = new Map()
     let res = nums[0];
     const len = nums.length;
+
     for (let i = 0; i < len / 2; i++) {
         map.set(nums[i], (map.get(nums[i]) || 0) + 1);
         map.set(nums[len - i - 1], (map.get(nums[len - i - 1]) || 0) + 1);
@@ -13,5 +14,6 @@ var majorityElement = function (nums) {
             res = nums[i]
         }
     }
+    
     return res;
 };
