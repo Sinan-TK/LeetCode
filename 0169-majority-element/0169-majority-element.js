@@ -18,7 +18,7 @@ var majorityElement = function (nums) {
         if (map.get(res) > len / 2) {
             return res;
         }
-        console.log(i, map.get(res))
+        // console.log(i, map.get(res))
     }
 
     return res;
