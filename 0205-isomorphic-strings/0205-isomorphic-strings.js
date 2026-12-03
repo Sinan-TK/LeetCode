@@ -10,11 +10,9 @@ var isIsomorphic = function (s, t) {
     for (let i = 0; i < s.length; i++) {
 
         if (map1.has(s[i]) && map1.get(s[i]) !== t[i]) {
-            // console.log(s[i])
             return false
         }
         if (map2.has(t[i]) && map2.get(t[i]) !== s[i]) {
-            // console.log(s[i])
             return false
         }
         map1.set(s[i], t[i])
