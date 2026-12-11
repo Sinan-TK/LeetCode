@@ -8,6 +8,9 @@ var rotate = function (nums, k) {
     if (k === 0) {
         return nums;
     };
-    let n = nums.splice(nums.length - k, k);
-    nums.splice(0,0,...n)
+    let n = new Array(k);
+    for (let i = 0; i < k; i++) {
+        n[k - i - 1] = nums.pop();
+    }
+    nums.splice(0, 0, ...n)
 }
