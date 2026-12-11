@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Sinan-TK/LeetCode/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/Sinan-TK/LeetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Sinan-TK/LeetCode/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Sinan-TK/LeetCode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/Sinan-TK/LeetCode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Sinan-TK/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sinan-TK/LeetCode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Sinan-TK/LeetCode/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/Sinan-TK/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Sinan-TK/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Divide and Conquer
