@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sinan-TK/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sinan-TK/LeetCode/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/Sinan-TK/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/Sinan-TK/LeetCode/tree/master/0704-binary-search) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Sinan-TK/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Divide and Conquer
 |  |
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Sinan-TK/LeetCode/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Sinan-TK/LeetCode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
