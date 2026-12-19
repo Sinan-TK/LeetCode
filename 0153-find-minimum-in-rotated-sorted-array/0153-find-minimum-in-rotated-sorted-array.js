@@ -19,7 +19,6 @@ function smallValue(nums, start, end) {
     }
 }
 
-
 var findMin = function (nums) {
     return smallValue(nums, 0, nums.length - 1)
 };
