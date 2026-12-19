@@ -1,37 +1,35 @@
-/**
- * @param {number[]} nums
- * @param {number} target
- * @return {boolean}
- */
-function searchNumber(nums, low, high, target) {
-    if (low > high) {
-        return false;
-    }
-    let mid = Math.floor((low + high) / 2);
-
-    if (nums[mid] === target) {
-        return true;
-    }
-
-    if (nums[mid] === nums[low]) {
-        return searchNumber(nums, low + 1, high, target)
-    }
-
-    if (nums[mid] > nums[low]) {
-        if (nums[low] <= target && nums[mid] > target) {
-            return searchNumber(nums, low, mid - 1, target);
+function search(nums, target) {
+    function searchRange(low, high) {
+        if (low > high) {
+            return false;
         }
-        return searchNumber(nums, mid + 1, high, target)
+
+        const mid = low + Math.floor((high - low) / 2);
+
+        if (nums[mid] === target) {
+            return true;
+        }
+
+        if (nums[low] === nums[mid] && nums[mid] === nums[high]) {
+            return searchRange(low, mid - 1) || searchRange(mid + 1, high);
+        }
+
+        if (nums[low] < nums[mid] || nums[mid] > nums[high]) {
+            // The left half is sorted.
+            if (nums[low] <= target && target < nums[mid]) {
+                return searchRange(low, mid - 1);
+            }
+
+            return searchRange(mid + 1, high);
+        }
+
+        // The right half is sorted.
+        if (nums[mid] < target && target <= nums[high]) {
+            return searchRange(mid + 1, high);
+        }
+
+        return searchRange(low, mid - 1);
     }
 
-    if (nums[high] >= target && nums[mid] < target) {// nums[mid] < target
-        return searchNumber(nums, mid + 1, high, target);
-    }
-    console.log(mid)
-    return searchNumber(nums, low, mid - 1, target)
+    return searchRange(0, nums.length - 1);
 }
-
-
-var search = function (nums, target) {
-    return searchNumber(nums, 0, nums.length - 1, target)
-};
