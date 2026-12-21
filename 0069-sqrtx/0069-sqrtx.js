@@ -23,8 +23,5 @@ function solve(num, start, end) {
 }
 
 var mySqrt = function (x) {
-    if (x === 0) return 0;
-    if (x < 4) return 1;
-    if (x < 9) return 2;
-    return solve(x, 1, x / 3)
+    return solve(x, 1, x)
 };
